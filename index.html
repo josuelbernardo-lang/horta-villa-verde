@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verde Água — Hidroponia fresca sem agrotóxicos</title>
+  <meta name="description" content="Verduras hidropônicas frescas, sem agrotóxicos. Peça por WhatsApp ou assine cestas com entregas na região." />
+  <meta name="theme-color" content="#059669" />
+
+  <!-- Fontes e Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Poppins','ui-sans-serif','system-ui'] },
+          colors: {
+            brand: { 50:'#ecfdf5',100:'#d1fae5',200:'#a7f3d0',300:'#6ee7b7',400:'#34d399',500:'#10b981',600:'#059669',700:'#047857',800:'#065f46',900:'#064e3b' }
+          },
+          boxShadow: { glow:'0 10px 25px rgba(16,185,129,.20)'}
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-up { opacity:.0; transform: translateY(16px); transition: .6s ease; }
+    .fade-up.show { opacity:1; transform: translateY(0); }
+  </style>
+</head>
+<body class=" bg-white text-slate-800">
+
+<header class="sticky top-0 z-50 bg-emerald-800 text-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3">
+        <img src="img/logo_villa_verde.jpg" class="h-14 w-auto" alt="Logo">
+        <span class="font-semibold">Horta Hidropônica Villa Verde</span>
+      </a>
+
+      <!-- Menu -->
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#sobre" class="hover:text-emerald-200">Sobre</a>
+        <a href="#midia" class="hover:text-emerald-200">Mídia</a>
+        <a href="#produtos" class="hover:text-emerald-200">Produtos</a>
+        <a href="#planos" class="hover:text-emerald-200">Planos</a>
+        <a href="#entrega" class="hover:text-emerald-200">Entrega</a>
+        <a href="#contato" class="hover:text-emerald-200">Contato</a>
+      </nav>
+
+      <!-- CTA WhatsApp -->
+      <a href="https://wa.me/5516992751388" target="_blank"
+        class="hidden md:flex items-center gap-2 bg-white text-emerald-700 px-3 py-1.5 rounded-lg shadow-sm hover:bg-slate-100">
+        <span>(16) 99275-1388</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ✅ Aqui está a faixa branca que você pediu -->
+<div class="w-full h-2 bg-white"></div>
+
+<!-- Hero -->
+<section id="home" class="relative">
+  <div class="h-[420px] w-full overflow-hidden">
+    <div class="w-full h-full bg-center bg-cover" style="background-image: url('img/carrossel1.jpg.JPG');">
+      <div class="w-full h-full bg-gradient-to-b from-black/30 via-black/20 to-black/40"></div>
+    </div>
+  </div>
+  <div class="absolute inset-0 flex items-center">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl text-white fade-up">
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Hidroponia fresca, <span class="text-brand-200">sem agrotóxicos</span>.</h1>
+        <p class="mt-3 text-white/90">Colheita do dia para sua casa ou restaurante. Assine cestas ou peça sob encomendas</p>
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre (expandido) -->
+<section id="sobre" class="py-20">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+     <img src="img/img2.jpg.JPG" 
+     alt="Bancadas de hidroponia" 
+     class="w-full rounded-2xl shadow-lg object-cover h-80 lg:h-[420px] -mt-8 lg:-mt-10 fade-up" />
+      <div class="fade-up">
+        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Hidroponia, prática e sustentável</h2>
+        <p class="mt-4 text-slate-600">Cultivamos sem solo, com água enriquecida em nutrientes, controle de pH e zero agrotóxicos. Assim garantimos folhas crocantes, limpas e com padrão constante, o ano todo.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl border border-slate-200">
+            <p class="font-semibold">Uso eficiente de água</p>
+            <p class="text-sm text-slate-600 mt-1">Até 90% menos consumo comparado ao cultivo tradicional.</p>
+          </div>
+          <div class="p-4 rounded-xl border border-slate-200">
+            <p class="font-semibold">Sem agrotóxicos</p>
+            <p class="text-sm text-slate-600 mt-1">Ambiente controlado e manejo responsável.</p>
+          </div>
+          <div class="p-4 rounded-xl border border-slate-200">
+            <p class="font-semibold">Padrão o ano todo</p>
+            <p class="text-sm text-slate-600 mt-1">Produção contínua, independente de clima.</p>
+          </div>
+          <div class="p-4 rounded-xl border border-slate-200">
+            <p class="font-semibold">Rastreabilidade</p>
+            <p class="text-sm text-slate-600 mt-1">Lotes identificados do berçário à colheita.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-slate-50 p-4 border border-slate-200">
+            <p class="text-sm text-slate-500">pH / EC</p>
+            <p class="text-xl font-bold">Monitoramento diário</p>
+          </div>
+          <div class="rounded-xl bg-slate-50 p-4 border border-slate-200">
+            <p class="text-sm text-slate-500">Água</p>
+            <p class="text-xl font-bold">Reuso em circuito fechado</p>
+          </div>
+          <div class="rounded-xl bg-slate-50 p-4 border border-slate-200">
+            <p class="text-sm text-slate-500">Higiene</p>
+            <p class="text-xl font-bold">Padrões de manipulação</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 grid lg:grid-cols-3 gap-6 fade-up">
+      <div class="p-6 rounded-2xl border border-slate-200 bg-white">
+        <h3 class="font-semibold">Do berçário à bancada</h3>
+        <p class="text-slate-600 text-sm mt-2">Mudas selecionadas, iluminação adequada e solução nutritiva balanceada por fase.</p>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200 bg-white">
+        <h3 class="font-semibold">Qualidade e frescor</h3>
+        <p class="text-slate-600 text-sm mt-2">Colheita sob demanda, embalagem ventilada e transporte refrigerado quando necessário.</p>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200 bg-white">
+        <h3 class="font-semibold">Sustentabilidade</h3>
+        <p class="text-slate-600 text-sm mt-2">Menos água, menos resíduos, mais eficiência por m² e menor pegada de carbono local.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NA MÍDIA -->
+<section id="midia" class="py-20 bg-slate-50">
+  <div class="text-center mt-10 mb-8">
+  <h2 class="text-3xl font-bold text-slate-900">Veja quem já falou da Horta Villa Verde</h2>
+  <p class="text-slate-600 mt-2">Reportagens e entrevistas sobre nosso trabalho em Ribeirão Preto.</p>
+</div>
+
+    <!-- GRID DE MATÉRIAS -->
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+  
+  <!-- Card 1 – Matéria ACidade ON -->
+  <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+    <img src="img/midia/corredor.jpg.JPG" alt="Matéria ACidade ON Ribeirão Preto"
+         class="w-full h-44 object-cover">
+    <div class="p-5">
+      <h3 class="font-semibold text-slate-900">
+        A rotina e os desafios de um pequeno produtor rural em Ribeirão Preto
+      </h3>
+      <p class="mt-2 text-sm text-slate-600">
+        ACidade ON Ribeirão Preto — do cultivo à comercialização.
+      </p>
+      <a href="https://share.google/5HDdZgy61snV9kfAJ" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 text-emerald-700 font-medium mt-3 hover:underline">
+        Ler matéria completa
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M13.5 4H20v6.5h-2V7.41l-7.8 7.8-1.4-1.42 7.8-7.8H13.5V4Z"/>
+        </svg>
+      </a>
+    </div>
+  </article>
+
+ <!-- Card 2 – Instagram sem imagem -->
+<article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+  <div class="w-full h-44 bg-emerald-100 flex items-center justify-center">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M7 2C4.24 2 ..."/> 
+    </svg>
+  </div>
+  <div class="p-5">
+    <h3 class="font-semibold text-slate-900">Entrevista no Instagram</h3>
+    <p class="mt-2 text-sm text-slate-600">Bastidores da rotina na horta Villa Verde.</p>
+    <a href="https://www.instagram.com/reel/C7EulrBuymK/" target="_blank"
+       class="inline-flex items-center gap-2 text-emerald-700 font-medium mt-3 hover:underline">
+      Ver no Instagram →
+    </a>
+  </div>
+</article>
+
+  <!-- Card 3 – Outro conteúdo do Instagram (padronizado) -->
+  <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+    <img src="img/midia/instagram2.jpg" alt="Post no Instagram"
+         class="w-full h-44 object-cover">
+    <div class="p-5">
+      <h3 class="font-semibold text-slate-900">Post no Instagram</h3>
+      <p class="mt-2 text-sm text-slate-600">
+        Produção, colheita e rotina da Horta Villa Verde no dia a dia.
+      </p>
+      <a href="https://www.instagram.com/p/B01XmAlA9FM" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 text-emerald-700 font-medium mt-3 hover:underline">
+        Ver no Instagram
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M13.5 4H20v6.5h-2V7.41l-7.8 7.8-1.4-1.42 7.8-7.8H13.5V4Z"/>
+        </svg>
+      </a>
+    </div>
+  </article>
+
+</div>
+<!-- Produtos (expandido com tags) -->
+<section id="produtos" class="py-14 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mt-10">
+  <h2 class="text-3xl font-bold text-slate-900">Produtos</h2>
+  <p class="text-slate-600 mt-2">Folhas e ervas hidropônicas selecionadas. Peça pelo WhatsApp.</p>
+</div>
+      <a href="https://wa.me/5516999999999?text=Ol%C3%A1!%20Quero%20receber%20a%20tabela%20completa%20de%20produtos." target="_blank" class="hidden sm:inline-flex items-center gap-2 text-sm rounded-full border px-4 py-2 hover:bg-slate-100">Solicite tabela completa</a>
+    </div>
+
+    <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Alface -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/alface.jpg.JPG" alt="Alface Crespa" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Alface Crespa</h3>
+          <p class="text-sm text-slate-600">Unidade • hidropônica</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">crocante</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">saladas</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 6,00</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20unidade%20de%20Alface%20Crespa%20hidrop%C3%B4nica" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Rúcula -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/rucula.jpg.JPG" alt="Rúcula" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Rúcula</h3>
+          <p class="text-sm text-slate-600">Maço • hidropônica</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">sabor intenso</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">pizzas</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 6,00</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20ma%C3%A7o%20de%20R%C3%BAcula%20hidrop%C3%B4nica" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Agrião -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/agriao.jpg.jpg" alt="Agrião" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Agrião</h3>
+          <p class="text-sm text-slate-600">Maço • hidropônico</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">picante</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">sanduíches</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 6,50</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20ma%C3%A7o%20de%20Agri%C3%A3o%20hidrop%C3%B4nico" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Manjericão -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/manjericao.jpg" alt="Manjericão" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Manjericão</h3>
+          <p class="text-sm text-slate-600">Vaso • hidropônico</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">aromático</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">massas</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 6,50</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20vaso%20de%20Manjeric%C3%A3o%20hidrop%C3%B4nico" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Cebolinha -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/cebolinha.jpg" alt="Cebolinha" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Cebolinha</h3>
+          <p class="text-sm text-slate-600">Maço • hidropônica</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">versátil</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">omeletes</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 5,50</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20ma%C3%A7o%20de%20Cebolinha%20hidrop%C3%B4nica" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Espinafre -->
+      <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm fade-up">
+        <img src="img/espinafre.jpg" alt="Espinafre" class="h-44 w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="font-semibold text-slate-900">Espinafre</h3>
+          <p class="text-sm text-slate-600">Maço • hidropônico</p>
+          <ul class="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">nutritivo</li>
+            <li class="px-2 py-0.5 rounded-full bg-slate-100">refogados</li>
+          </ul>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-semibold">R$ 6,50</span>
+            <a href="https://wa.me/5516992751388?text=Quero%201%20ma%C3%A7o%20de%20Espinafre%20hidrop%C3%B4nico" target="_blank" class="text-sm inline-flex items-center gap-2 rounded-full bg-brand-600 text-white px-4 py-2 hover:bg-brand-700">Pedir</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Planos -->
+<section id="planos" class="py-20">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-slate-900 text-center">Assinaturas de cestas</h2>
+    <p class="text-slate-600 text-center mt-2">Receba uma seleção de folhas frescas periodicamente.</p>
+    <div class="mt-10 grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div class="p-6 rounded-2xl border border-slate-200 bg-white fade-up">
+        <p class="text-sm font-medium text-brand-700">Iniciante</p>
+        <h3 class="mt-2 text-2xl font-bold">Semanal</h3>
+        <p class="text-slate-600 mt-2">4 a 5 itens • 1x/semana</p>
+        <p class="mt-4 text-3xl font-extrabold">R$ 59<span class="text-base font-semibold">/sem</span></p>
+        <a href="https://wa.me/5516992751388?text=Quero%20assinar%20o%20plano%20Semanal" target="_blank" class="mt-6 inline-flex w-full justify-center rounded-full bg-brand-600 text-white py-3 font-semibold hover:bg-brand-700">Assinar</a>
+      </div>
+      <div class="p-6 rounded-2xl border-2 border-brand-600 bg-white shadow-glow fade-up">
+
+        <p class="text-sm font-medium text-brand-700">Mais popular</p>
+        <h3 class="mt-2 text-2xl font-bold">Quinzenal</h3>
+        <p class="text-slate-600 mt-2">6 a 7 itens • 2x/mês</p>
+        <p class="mt-4 text-3xl font-extrabold">R$ 79<span class="text-base font-semibold">/quinz</span></p>
+        <a href="https://wa.me/5516992751388?text=Quero%20assinar%20o%20plano%20Quinzenal" target="_blank" class="mt-6 inline-flex w-full justify-center rounded-full bg-brand-600 text-white py-3 font-semibold hover:bg-brand-700">Assinar</a>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200 bg-white fade-up">
+
+        <p class="text-sm font-medium text-brand-700">Famílias</p>
+        <h3 class="mt-2 text-2xl font-bold">Mensal</h3>
+        <p class="text-slate-600 mt-2">8 a 10 itens • 1x/mês</p>
+        <p class="mt-4 text-3xl font-extrabold">R$ 99<span class="text-base font-semibold">/mês</span></p>
+        <a href="https://wa.me/5516992751388?text=Quero%20assinar%20o%20plano%20Mensal" target="_blank" class="mt-6 inline-flex w-full justify-center rounded-full bg-brand-600 text-white py-3 font-semibold hover:bg-brand-700">Assinar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Entrega (expandido) -->
+<section id="entrega" class="py-14 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-slate-900 mt-6 text-center">Entrega</h2>
+    <div class="mt-10 grid lg:grid-cols-2 gap-8 items-start">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 fade-up">
+        <h3 class="text-xl font-semibold">Entregas e Horários</h3>
+        <ul class="mt-3 text-slate-600 list-disc pl-5">
+          <li>Segunda a Sexta: das 10h–13h / 15h- 18h</li>
+          <li>Sabádo: das 10h–13h</li>
+        </ul>
+        <p class="text-left text-emerald-700 font-semibold mt-4">
+  Entregamos em Ribeirão Preto e Bonfim Paulista<br>
+  Pedido mínimo R$80,00
+</p>
+        <div class="mt-4 grid sm:grid-cols-2 gap-3 text-sm">
+          <div class="rounded-xl bg-slate-50 p-4 border border-slate-200">
+            <p class="font-semibold">Embalagem</p>
+            <p class="text-slate-600 mt-1">Sacos ventilados, identificação por lote e data da colheita.</p>
+          </div>
+          <div class="rounded-xl bg-slate-50 p-4 border border-slate-200">
+            <p class="font-semibold">Conservação</p>
+            <p class="text-slate-600 mt-1">Transporte refrigerado quando necessário.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-md">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.248503298183!2d-47.811930124830864!3d-21.18772327990332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b9b860c25e9a0b%3A0xbdf8cea50517dcd!2sRua%20Patroc%C3%ADnio%2C%203085%20-%20Centro%2C%20Ribeir%C3%A3o%20Preto%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1730423300000!5m2!1spt-BR!2sbr"
+          width="100%"
+          height="380"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="pt-10 pb-20 bg-slate-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+    
+    <h2 class="text-3xl font-bold text-slate-900">Fale Conosco</h2>
+    <p class="text-slate-600 mt-2">
+      Estamos à disposição para pedidos, dúvidas ou parcerias.
+    </p>
+
+    <div class="mt-6 space-y-3 text-lg">
+      <p>📍 R. Patrocínio, 3085 – Jardim Paulistano, Ribeirão Preto – SP</p>
+      <p>📞 (16) 3967-6855 | 📱 (16) 99275-1388</p>
+    </div>
+
+    <a href="https://wa.me/5516992751388" target="_blank"
+       class="mt-6 inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-5 py-3 rounded-lg shadow">
+      💬 Falar no WhatsApp
+    </a>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-emerald-600 text-white text-center py-4 text-sm">
+  © 2025 Horta Hidropônica Villa Verde. Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Ano no footer
+  const yEl = document.getElementById('year');
+  if (yEl) yEl.textContent = new Date().getFullYear();
+
+  // Toggle menu mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  menuBtn?.addEventListener('click', () => mobileNav?.classList.toggle('hidden'));
+
+  // Animação simples ao rolar
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+  }, { threshold: .12 });
+  document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
